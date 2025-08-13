@@ -1,0 +1,48 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body .profile.section {
+  padding: 20px;
+  margin: 20px;
+  background-color: grey;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact.info {
+  background-color: gray;
+  padding: 20px;
+  margin: 20px;
+  color: white;
+}
+
+.skills {
+  background-color: aqua;
+  padding: 20px;
+  margin: 20px;
+}
+
+.work.experience {
+  background-color: aqua;
+  padding: 20px;
+  margin: 20px;
+}
+
+.local.market {
+  color: yellow;
+}
+
+.shop.assistant {
+  color: yellow;
+}
+
+.about {
+  background-color: aqua;
+  padding: 20px;
+  margin: 20px;
+}
